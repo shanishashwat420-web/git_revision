@@ -1,2 +1,2 @@
 #revise
-revise git and github
+revise git and github.
